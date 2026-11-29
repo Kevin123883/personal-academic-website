@@ -39,7 +39,7 @@ export const hero = {
 
 export const aboutSection = {
   intro: [
-    'I am a PhD candidate in Supply Chain, Operations & Technology at Olin Business School, Washington University in St. Louis, advised by Lingxiu Dong.',
+    'I am a PhD candidate in Supply Chain, Operations & Technology at Olin Business School, Washington University in St. Louis, advised by Lingxiu Dong and Dennis Zhang.',
     'My research asks a simple question with complicated answers: when AI can search, decide, and coordinate, what happens to everything the pre-AI era built for humans, from e-commerce platforms to firm structures and market institutions? Agentic commerce is my current entry point, but the question runs wider. I approach it with economic modeling, and I keep the models honest with empirical work on real operational data.',
     'Before WashU, I earned a B.S. in Statistics from the University of Science and Technology of China.',
   ],

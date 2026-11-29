@@ -69,7 +69,8 @@ export interface EducationEntry {
   location: string;
   /** e.g. "2024 - present" */
   date: string;
-  advisor?: string;
+  /** Listed in order, e.g. ["Lingxiu Dong", "Dennis Zhang"] */
+  advisors?: string[];
   notes?: string[];
 }
 

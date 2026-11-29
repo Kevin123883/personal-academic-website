@@ -21,6 +21,7 @@ export const translations = {
       awards: 'Awards & Honors',
       service: 'Service & Outreach',
       advisor: 'Advisor',
+      advisors: 'Advisors',
     },
     research: {
       title: 'Research',
@@ -72,6 +73,7 @@ export const translations = {
       awards: '荣誉奖项',
       service: '服务与拓展',
       advisor: '导师',
+      advisors: '导师',
     },
     research: {
       title: '研究',

@@ -124,7 +124,11 @@ function About() {
                 <span className="edu-school">
                   {e.institution}, {e.date}
                 </span>
-                {e.advisor && <span className="edu-advisor">Advisor: {e.advisor}</span>}
+                {e.advisors?.length > 0 && (
+                  <span className="edu-advisor">
+                    {e.advisors.length > 1 ? 'Advisors' : 'Advisor'}: {e.advisors.join(' & ')}
+                  </span>
+                )}
               </li>
             ))}
           </ul>
