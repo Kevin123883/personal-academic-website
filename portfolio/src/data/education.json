@@ -5,7 +5,7 @@
     "institution": "Washington University in St. Louis",
     "location": "St. Louis",
     "date": "2024 - present",
-    "advisor": "Lingxiu Dong"
+    "advisors": ["Lingxiu Dong", "Dennis Zhang"]
   },
   {
     "id": "ustc-bs",

@@ -52,7 +52,7 @@ npm install
    - Conference presentations, awards, and other news items (website only)
 
 7. **Update your education and CV-only sections:**
-   - `data/education.json` — degrees, advisor (shown on the home page and the CV)
+   - `data/education.json` — degrees, advisors (shown on the home page and the CV)
    - `data/cv.json` — awards, presentations, mentoring, service, development, peer review, memberships
 
 ### Development
@@ -328,7 +328,7 @@ work use `note` (e.g. `"In preparation."`) instead of `venue`.
     "institution": "University Name",
     "location": "City",
     "date": "2024 - present",
-    "advisor": "Advisor Name"
+    "advisors": ["Advisor Name", "Co-advisor Name"]
   }
 ]
 ```

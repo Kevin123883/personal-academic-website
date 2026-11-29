@@ -155,7 +155,11 @@ writeSection(
 const eduEntries = education.map((e) => {
   const where = [e.institution, e.location].filter(Boolean).map(tex).join(', ');
   const lines = [headline(where, texDate(e.date)), tex(e.degree)];
-  if (e.advisor) lines.push(`Advisor: Dr.~${tex(e.advisor)}`);
+  const advisors = e.advisors ?? [];
+  if (advisors.length > 0) {
+    const label = advisors.length > 1 ? 'Advisors' : 'Advisor';
+    lines.push(`${label}: ${advisors.map((a) => `Dr.~${tex(a)}`).join(' \\& ')}`);
+  }
   const notes = itemize((e.notes ?? []).map(tex));
   return lines.join('\n\\\\ ') + (notes ? `\n${notes}` : '');
 });

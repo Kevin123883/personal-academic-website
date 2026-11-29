@@ -111,9 +111,13 @@ export default function Home() {
                       {entry.date}
                     </span>
                   </div>
-                  {entry.advisor && (
+                  {entry.advisors && entry.advisors.length > 0 && (
                     <p className="mt-1.5 text-sm text-stone-500">
-                      {t.home.advisor}: Dr. {entry.advisor}
+                      {entry.advisors.length > 1
+                        ? t.home.advisors
+                        : t.home.advisor}
+                      :{' '}
+                      {entry.advisors.map((a) => `Dr. ${a}`).join(' & ')}
                     </p>
                   )}
                 </li>
